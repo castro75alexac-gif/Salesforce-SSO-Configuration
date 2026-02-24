@@ -45,3 +45,4 @@ This lab demonstrates hands-on experience with **Identity and Access Management 
 27. Click on **Log in with SSO** (The SSO name put Under name in Salesforce)
 28. You should be logged in your Salesforce page
 ## Conclusion
+In this lab I demonstrated how to add an app on the Entra ID portal, and how to configure SSO login. 
