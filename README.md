@@ -14,7 +14,7 @@ This lab demonstrates hands-on experience in **Identity and Access Management (I
 <img width="1536" height="849" alt="pic 1" src="https://github.com/user-attachments/assets/e6b4fa2a-964b-411d-9169-8e468074d725" />
 
 3. Then go to **Entra Admin Center**, under **Entra ID** go to **Enterprise Apps**
-4. Click on **New Applications**
+4. Click on **New Application**
 
 <img width="1536" height="797" alt="pic 2" src="https://github.com/user-attachments/assets/f0042499-975e-4f1a-8800-0fad17dd8506" />
 
