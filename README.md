@@ -66,7 +66,7 @@ This lab demonstrates hands-on experience in **Identity and Access Management (I
    
 <img width="1536" height="863" alt="pic 12" src="https://github.com/user-attachments/assets/93516a79-81dc-4200-87aa-6a5765d95290" />
 
-- Click new From MetaData File
+- Click **new From MetaData File**
 - Upload the **Metadata XML Download**
 - Then click **Create**
 - Change the name and API name 
@@ -75,7 +75,7 @@ This lab demonstrates hands-on experience in **Identity and Access Management (I
 - Do the same for **Single Logout Request Binding**
 - Last, paste the **Logout URL** in **Custom Logout URL
 - And Save your Settings
-24. Go back to my Domain Settings
+24. Go back to **My Domain Settings**
 
 <img width="1536" height="849" alt="pic 1" src="https://github.com/user-attachments/assets/83e95f3e-b78d-4635-961f-1318303af409" />
 
