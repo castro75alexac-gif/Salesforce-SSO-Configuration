@@ -4,6 +4,7 @@ This lab demonstrates hands-on experience with **Identity and Access Management 
 - Add Salesforce in Entra ID
 - Configure SAML-based SSO for Salesforce application
 - Sign in Salesforce using SSO login
+## Pre-Requisites
 ## Steps Completed
 1. To start you will need to get the **URL or ID from Salesforce**
 2. It’s located under **My Domain Settings** 
