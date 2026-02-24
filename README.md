@@ -23,7 +23,7 @@ This lab demonstrates hands-on experience in **Identity and Access Management (I
 
 <img width="1536" height="794" alt="Pic 3" src="https://github.com/user-attachments/assets/ba4fc0d5-8cd2-4980-903a-5c44b659dfde" />
 
-7. Next Assign users
+7. Next click on **Assign users and groups**
 
 <img width="1536" height="811" alt="pic 9" src="https://github.com/user-attachments/assets/feecb0c4-455f-4aa1-940c-401ee71af0f6" />
 
