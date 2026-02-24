@@ -1,5 +1,5 @@
 # Salesforce SSO Login Configuration
-This lab demonstrates hands-on experience with **Identity and Access Management (IAM)** in **Azure Entra ID**, focusing on **Single Sign-On (SSO)** using **SAML**.
+This lab demonstrates hands-on experience with **Identity and Access Management (IAM)** in **Azure Entra ID**, focusing on **Single Sign-On (SSO)** using **SAML** and **OAuth**.
 ## Lab Objective
 - Add Salesforce in Entra ID
 - Configure SAML-based SSO for Salesforce application
