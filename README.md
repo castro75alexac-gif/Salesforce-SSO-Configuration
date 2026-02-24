@@ -13,20 +13,35 @@ This lab demonstrates hands-on experience with **Identity and Access Management 
 
 <img width="1536" height="849" alt="pic 1" src="https://github.com/user-attachments/assets/e6b4fa2a-964b-411d-9169-8e468074d725" />
 
-4. In **Entra ID**, Go to **Enterprise Applications**
+4. Then go to **Entra Admin Center**, under **Entra ID** go to **Enterprise Apps**
 5. Click on **New Applications**
 
 <img width="1536" height="797" alt="pic 2" src="https://github.com/user-attachments/assets/f0042499-975e-4f1a-8800-0fad17dd8506" />
 
 7. Search for **Salesforce**, and click it
-8. Hit **Create** Button 
+8. Hit **Create** Button on the bottom
 
 <img width="1536" height="794" alt="Pic 3" src="https://github.com/user-attachments/assets/ba4fc0d5-8cd2-4980-903a-5c44b659dfde" />
 
-10. Go back to **Enterprise Applications** home page
-11. Go to **All Applications** under the Manage tab
-12. Click on **Salesforce**
-13. Go to **Single sign on** under Manage Tab
+10. Next Assign users
+
+<img width="1536" height="811" alt="pic 9" src="https://github.com/user-attachments/assets/feecb0c4-455f-4aa1-940c-401ee71af0f6" />
+
+12. Click add User
+13. Then select a role
+
+<img width="1536" height="808" alt="pic 10" src="https://github.com/user-attachments/assets/1822a5cf-bd17-4b39-91c9-8a4176577340" />
+
+14. Next click **Assign**
+15. Go to **Role and Administrators**
+16. Click on **cloud application administrator**
+
+<img width="1536" height="802" alt="pic 11" src="https://github.com/user-attachments/assets/36d0fcbf-0228-4ebc-88ce-603b0352ed60" />
+
+18. Click **add assignments** and add someone as the **Cloud App Admin**
+19. Go back to **Enterprise Applications** home page
+21. Click on **Salesforce**
+22. Go to **Single sign on** under Manage Tab
 
 <img width="1536" height="808" alt="Pic 4" src="https://github.com/user-attachments/assets/169a6a27-aa50-458c-9769-06b95b522db2" />
 
@@ -38,31 +53,44 @@ This lab demonstrates hands-on experience with **Identity and Access Management 
 
 <img width="1533" height="806" alt="Pic 5" src="https://github.com/user-attachments/assets/ed6a1985-ec9f-438c-8acc-6a5819a89610" />
 
-18. Scroll down to **SAML Certifications**
-19. Download **Certificate (Raw) & Federation Metadata XML**
-20. Scroll Down to **Set Up Salesforce** and copy **Logout URL**
+18. Then Click **Save**
+19. Scroll down to **SAML Certifications**
+20. Download **Certificate (Raw) & Federation Metadata XML**
+21. Scroll Down to **Set Up Salesforce** and copy **Logout URL**
 
 <img width="1536" height="807" alt="Pic 6" src="https://github.com/user-attachments/assets/31593437-63ce-48f1-a82f-27a61eb25708" />
 
 22. Go to your Salesforce, and configure the **Single Sign On Settings**
-    1. **Enable SAML**
+    1. Navigate to Single Sign on Settings and click Edit
+    2. Click **Enable SAML** then **Save**
    
-    <img width="1536" height="861" alt="Pic 7" src="https://github.com/user-attachments/assets/34453d49-96d3-4084-8b5e-7b6db66e410e" />
+<img width="1536" height="863" alt="pic 12" src="https://github.com/user-attachments/assets/93516a79-81dc-4200-87aa-6a5765d95290" />
 
-    3. Upload the **Metadata XML Download**  
-    4. Add a name for these settings
-    5. Upload the **Cetificate (Raw) Download**
+    3. Click new From MetaData File
+    4. Upload the **Metadata XML Download**
+    5. Then click **Create**
+    4. Change the name and API name 
+    5. Under **Identity Provider Certificate** Upload the **Cetificate (Raw) Download**
     6. Under **Service Provider Initiated Request Binding** click HTTP Post
     7. Do the same for **Single Logout Request Binding**
-    8. Last, paste the **Logout URL**
+    8. Last, paste the **Logout URL** in **Custom Logout URL
     9. And Save your Settings
-23. Go back to **Entra ID** portal
-24. Scroll down to **Test Single sign-on with salesforce**
-25. Then click **Test Sign in**
+23. Go back to my Domain Settings
+
+<img width="1536" height="849" alt="pic 1" src="https://github.com/user-attachments/assets/83e95f3e-b78d-4635-961f-1318303af409" />
+
+24. Scroll down to **Authentication Configuration** and click **Edit**
+25. Click the box of the name of your SSO settings, then click **Save**
+26. Go back to **Entra ID** portal
+27. Scroll down to **Test Single sign-on with salesforce**
+28. Then click **Test Sign in**
 
 <img width="1536" height="808" alt="pic 8" src="https://github.com/user-attachments/assets/cc9d666d-50b1-4c1f-94ac-c204c55a205e" />
 
 27. Click on **Log in with SSO** (The SSO name put Under name in Salesforce)
-28. You should be logged in your Salesforce page
+And that will take you to your main page on salesforce
+
+<img width="1536" height="853" alt="pic 13" src="https://github.com/user-attachments/assets/e2f22240-96ca-40d0-90ea-d70398aaf1c0" />
+
 ## Conclusion
 In this lab I demonstrated how to add an app on the Entra ID portal, and how to configure SSO login. 
