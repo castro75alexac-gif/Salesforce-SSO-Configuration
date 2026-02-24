@@ -62,7 +62,7 @@ This lab demonstrates hands-on experience in **Identity and Access Management (I
 
 23. Go to your Salesforce, and configure the **Single Sign On Settings**
     1. Navigate to Single Sign on Settings and click Edit
-    2. Click **Enable SAML** then **Save**
+    2. Click the box **SAML Enabled** then **Save**
    
 <img width="1536" height="863" alt="pic 12" src="https://github.com/user-attachments/assets/93516a79-81dc-4200-87aa-6a5765d95290" />
 
