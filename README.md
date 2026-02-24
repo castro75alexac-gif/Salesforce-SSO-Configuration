@@ -46,7 +46,7 @@ This lab demonstrates hands-on experience in **Identity and Access Management (I
 <img width="1536" height="808" alt="Pic 4" src="https://github.com/user-attachments/assets/169a6a27-aa50-458c-9769-06b95b522db2" />
 
 17. Click **SAML** 
-18. Under Basic SAML Configuration add **URL or ID from Salesforce** (From Step 1)in the following
+18. Under Basic SAML Configuration add **URL or ID from Salesforce** (From Step 1) in the following
     1. Identifier ID
     2. Reply URL
     3. Sign on URL
