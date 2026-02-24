@@ -61,7 +61,7 @@ This lab demonstrates hands-on experience in **Identity and Access Management (I
 <img width="1536" height="807" alt="Pic 6" src="https://github.com/user-attachments/assets/31593437-63ce-48f1-a82f-27a61eb25708" />
 
 23. Go to your Salesforce, and configure the **Single Sign On Settings**
-- Navigate to Single Sign on Settings and click Edit
+- Navigate to **Single Sign on** Settings and click **Edit**
 - Click the box **SAML Enabled** then **Save**
    
 <img width="1536" height="863" alt="pic 12" src="https://github.com/user-attachments/assets/93516a79-81dc-4200-87aa-6a5765d95290" />
@@ -69,12 +69,12 @@ This lab demonstrates hands-on experience in **Identity and Access Management (I
 - Click **new From MetaData File**
 - Upload the **Metadata XML Download**
 - Then click **Create**
-- Change the name and API name 
+- Change the **Name** and **API name** 
 - Under **Identity Provider Certificate** Upload the **Cetificate (Raw) Download**
-- Under **Service Provider Initiated Request Binding** click HTTP Post
+- Under **Service Provider Initiated Request Binding** click **HTTP Post**
 - Do the same for **Single Logout Request Binding**
-- Last, paste the **Logout URL** in **Custom Logout URL
-- And Save your Settings
+- Last, paste the **Logout URL** in **Custom Logout URL**
+- And **Save** your Settings
 24. Go back to **My Domain Settings**
 
 <img width="1536" height="849" alt="pic 1" src="https://github.com/user-attachments/assets/83e95f3e-b78d-4635-961f-1318303af409" />
